@@ -2,7 +2,7 @@
 
 |<img src="https://user-images.githubusercontent.com/45344633/75424637-6bf51380-5984-11ea-8eba-6747d8259d5b.png" width="250px" height="100px" title="Swift logo" aligin="left"/>  
 |:---|
-|<sub>패러다임: 프로토콜, 객체 지향 프로그래밍, 함수형 프로그래밍, 명령형 프로그래밍, 블록형</sub><br/><sub>설계자: 크리스 라트너
+|<sub>오피스 제품군: 복합 문서 포맷 OOXML 스프레드시트ML 프레젠테이션ML 워드프로세싱ML ODF UOF</sub><br/>
 
 마크다운(markdown)은 일반 텍스트 문서의 양식을 편집하는 문법이다. README 파일이나 온라인 문서, 혹은 일반 텍스트 편집기로 문서 양식을 편집할 때 쓰인다. 마크다운을 이용해 작성된 문서는 쉽게 HTML 등 다른 문서형태로 변환이 가능하다.
 ## 헤더(Header)
