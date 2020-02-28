@@ -1,6 +1,6 @@
 # 마크다운(Markdown)
 
-|<img src="https://user-images.githubusercontent.com/45344633/75424637-6bf51380-5984-11ea-8eba-6747d8259d5b.png" width="350px" height="100px" title="Swift logo" aligin="left"/>  
+|<img src="https://user-images.githubusercontent.com/45344633/75424637-6bf51380-5984-11ea-8eba-6747d8259d5b.png" width="250px" height="100px" title="Swift logo" aligin="left"/>  
 |:---|
 |<sub>패러다임: 프로토콜, 객체 지향 프로그래밍, 함수형 프로그래밍, 명령형 프로그래밍, 블록형</sub><br/><sub>설계자: 크리스 라트너
 
